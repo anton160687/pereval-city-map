@@ -1,0 +1,30 @@
+{
+  "name": "pereval-city-map",
+  "version": "0.1.0",
+  "description": "Interactive city-map visualization of AI coding-agent activity (demo data).",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "node --test test/simulation.test.mjs",
+    "insights": "python scripts/export_insights.py --out src/insights.json"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "ws": "^8.23.1"
+  }
+}

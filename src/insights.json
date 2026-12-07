@@ -1,0 +1,268 @@
+{
+  "generatedAt": "2026-12-05T09:08:29.000Z",
+  "source": "Demo snapshot",
+  "totals": {
+    "sessions": 115,
+    "tokens": 737010000
+  },
+  "external": {
+    "vscodeSessions": 115,
+    "githubCalls": 45,
+    "fetchCalls": 309
+  },
+  "projects": [
+    {
+      "key": "jarvis",
+      "sessions": 42,
+      "tokens": 84150000,
+      "firstSeen": "2026-10-12T12:33:23.736Z",
+      "lastSeen": "2026-12-04T20:58:50.687Z",
+      "linesAdded": 12400,
+      "files": 380,
+      "requests": 2100,
+      "features": [
+        { "id": "map", "label": "Карта", "tier": "workshop", "tokens": 12000000 },
+        { "id": "demo", "label": "Демо-данные", "tier": "bench", "tokens": 4500000 }
+      ]
+    },
+    {
+      "key": "atlas-platform",
+      "sessions": 28,
+      "tokens": 312400000,
+      "firstSeen": "2026-10-09T09:08:22.713Z",
+      "lastSeen": "2026-12-03T17:51:52.602Z",
+      "linesAdded": 54210,
+      "files": 2940,
+      "requests": 9860,
+      "features": [
+        { "id": "auth", "label": "Авторизация", "tier": "factory", "tokens": 38500000 },
+        { "id": "builder", "label": "Конструктор", "tier": "plant", "tokens": 74200000 }
+      ]
+    },
+    {
+      "key": "catalog-core",
+      "sessions": 21,
+      "tokens": 178900000,
+      "firstSeen": "2026-11-11T18:24:40.348Z",
+      "lastSeen": "2026-12-04T09:12:11.831Z",
+      "linesAdded": 38640,
+      "files": 1780,
+      "requests": 14220,
+      "features": [
+        { "id": "filters", "label": "Фильтры", "tier": "workshop", "tokens": 21400000 },
+        { "id": "import", "label": "Импорт", "tier": "factory", "tokens": 36800000 },
+        { "id": "seo", "label": "SEO", "tier": "shed", "tokens": 9800000 }
+      ]
+    },
+    {
+      "key": "storefront",
+      "sessions": 14,
+      "tokens": 96800000,
+      "firstSeen": "2026-10-08T19:33:09.199Z",
+      "lastSeen": "2026-12-04T18:01:40.281Z",
+      "linesAdded": 22310,
+      "files": 960,
+      "requests": 6480,
+      "features": [
+        { "id": "pages", "label": "Страницы", "tier": "workshop", "tokens": 18600000 },
+        { "id": "ssl", "label": "Сертификаты", "tier": "shed", "tokens": 2400000 }
+      ]
+    },
+    {
+      "key": "portal-site",
+      "sessions": 9,
+      "tokens": 64200000,
+      "firstSeen": "2026-10-12T06:44:34.886Z",
+      "lastSeen": "2026-11-17T11:29:02.399Z",
+      "linesAdded": 9870,
+      "files": 410,
+      "requests": 2340,
+      "features": [
+        { "id": "stats", "label": "Статистика", "tier": "bench", "tokens": 6300000 }
+      ]
+    },
+    {
+      "key": "insights-ext",
+      "sessions": 1,
+      "tokens": 560000,
+      "firstSeen": "2026-11-16T09:07:06.931Z",
+      "lastSeen": "2026-11-16T09:34:34.552Z",
+      "linesAdded": 640,
+      "files": 28,
+      "requests": 96,
+      "features": [
+        { "id": "counter", "label": "Счётчик токенов", "tier": "bench", "tokens": 560000 }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "2e16f6a3-6e6d-4005-84c0-48852110f7e0",
+      "project": "jarvis",
+      "title": "Планирование карты агентов",
+      "model": "gpt-5.1",
+      "updatedAt": "2026-12-04T20:58:50.687Z",
+      "requests": 62,
+      "tokens": 6132429,
+      "toolCalls": 109,
+      "topTools": ["web_fetch", "powershell", "view"],
+      "lastTool": "read_powershell",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "c958d786-2d65-4acc-a174-609e06c91aab",
+      "project": "jarvis",
+      "title": "Документация и демо-снимок",
+      "model": "claude-sonnet-4.5",
+      "updatedAt": "2026-12-04T19:25:03.909Z",
+      "requests": 24,
+      "tokens": 1440159,
+      "toolCalls": 76,
+      "topTools": ["view", "edit", "grep"],
+      "lastTool": "task_complete",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "a3beccfd-8db1-4fc8-a094-ca9da2707eaa",
+      "project": "jarvis",
+      "title": "Проверка живой ленты",
+      "model": "gemini-3-pro",
+      "updatedAt": "2026-12-02T08:00:00.000Z",
+      "requests": 31,
+      "tokens": 2100000,
+      "toolCalls": 44,
+      "topTools": ["powershell", "view", "ask_user"],
+      "lastTool": "ask_user",
+      "lastToolOk": null,
+      "pending": "question"
+    },
+    {
+      "id": "57aa1802-7da8-47ba-80f1-8f6bef61e5a9",
+      "project": "atlas-platform",
+      "title": "Проверка входа через SSO",
+      "model": "deepseek-v3.2",
+      "updatedAt": "2026-12-03T17:51:52.602Z",
+      "requests": 107,
+      "tokens": 12933703,
+      "toolCalls": 148,
+      "topTools": ["powershell", "view", "grep"],
+      "lastTool": "task_complete",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "5ba5ff6d-fd2b-4298-9a1b-db96178eba93",
+      "project": "atlas-platform",
+      "title": "Рефакторинг конструктора страниц",
+      "model": "claude-sonnet-4.5",
+      "updatedAt": "2026-12-01T15:35:09.568Z",
+      "requests": 176,
+      "tokens": 23023404,
+      "toolCalls": 189,
+      "topTools": ["powershell", "clickElement", "runPlaywrightCode"],
+      "lastTool": "openBrowserPage",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "370a5db5-1544-46ad-b669-11adfb3769c4",
+      "project": "catalog-core",
+      "title": "Фильтры каталога товаров",
+      "model": "deepseek-v3.2",
+      "updatedAt": "2026-12-04T09:12:11.831Z",
+      "requests": 43,
+      "tokens": 3639495,
+      "toolCalls": 55,
+      "topTools": ["powershell", "view", "edit"],
+      "lastTool": "powershell",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "a07890ab-ec42-482d-842f-1288d38fbb57",
+      "project": "catalog-core",
+      "title": "Импорт данных поставщика",
+      "model": "gpt-5.1",
+      "updatedAt": "2026-12-03T12:51:52.000Z",
+      "requests": 623,
+      "tokens": 168295626,
+      "toolCalls": 661,
+      "topTools": ["powershell", "edit", "view"],
+      "lastTool": "powershell",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "97d84289-0158-4583-b244-6b672d957f21",
+      "project": "storefront",
+      "title": "Ускорить загрузку страниц",
+      "model": "deepseek-v3.2",
+      "updatedAt": "2026-11-17T11:29:02.399Z",
+      "requests": 144,
+      "tokens": 24771930,
+      "toolCalls": 196,
+      "topTools": ["powershell", "view", "grep"],
+      "lastTool": "powershell",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "a977efcb-aef0-469c-a4ec-7d4e33e55cd9",
+      "project": "storefront",
+      "title": "Бесплатный SSL-сертификат",
+      "model": "gpt-5.1",
+      "updatedAt": "2026-12-04T16:36:57.273Z",
+      "requests": 48,
+      "tokens": 3583484,
+      "toolCalls": 67,
+      "topTools": ["powershell", "read_powershell", "view"],
+      "lastTool": "powershell",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "b10a2906-9e8e-462a-92b9-7d5f38cab669",
+      "project": "portal-site",
+      "title": "Выгрузка статистики посещений",
+      "model": "deepseek-v3.2",
+      "updatedAt": "2026-11-17T11:29:02.053Z",
+      "requests": 49,
+      "tokens": 4534619,
+      "toolCalls": 61,
+      "topTools": ["powershell", "view", "edit"],
+      "lastTool": "edit",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "bc28aacb-e464-4c4a-ab2e-952a5ab04245",
+      "project": "portal-site",
+      "title": "Кэширование портала",
+      "model": "claude-sonnet-4.5",
+      "updatedAt": "2026-11-16T10:00:00.000Z",
+      "requests": 88,
+      "tokens": 8200000,
+      "toolCalls": 97,
+      "topTools": ["powershell", "grep", "edit"],
+      "lastTool": "task_complete",
+      "lastToolOk": true,
+      "pending": null
+    },
+    {
+      "id": "980d432a-cb5a-4ee6-b088-2db5d1e7d0a6",
+      "project": "insights-ext",
+      "title": "Учёт сессий и токенов",
+      "model": "gpt-5.1",
+      "updatedAt": "2026-11-16T09:34:34.552Z",
+      "requests": 12,
+      "tokens": 559779,
+      "toolCalls": 21,
+      "topTools": ["view", "edit", "powershell"],
+      "lastTool": "view",
+      "lastToolOk": true,
+      "pending": null
+    }
+  ]
+}

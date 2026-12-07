@@ -1,0 +1,59 @@
+{
+  "width": 16,
+  "height": 11,
+  "roads": [
+    "................",
+    "................",
+    "................",
+    "..############..",
+    "....#......#....",
+    "....#......#....",
+    "....#......#....",
+    "..############..",
+    "................",
+    "................",
+    "................"
+  ],
+  "capitol": {
+    "id": "jarvis", "name": "Джарвис",
+    "x": 6, "y": 4, "width": 4, "height": 3, "gate": { "x": 8, "y": 7 },
+    "stations": ["intake", "memory", "review", "residence"]
+  },
+  "slots": [
+    { "x": 1, "y": 1, "width": 3, "height": 2, "gate": { "x": 2, "y": 3 }, "color": "#c18a64", "stations": ["intake", "desk", "residence"] },
+    { "x": 6, "y": 1, "width": 3, "height": 2, "gate": { "x": 7, "y": 3 }, "color": "#7da69e", "stations": ["desk", "review", "residence"] },
+    { "x": 12, "y": 1, "width": 3, "height": 2, "gate": { "x": 13, "y": 3 }, "color": "#abb18a", "stations": ["desk", "archive", "residence"] },
+    { "x": 1, "y": 8, "width": 3, "height": 2, "gate": { "x": 2, "y": 7 }, "color": "#a7a47a", "stations": ["memory", "desk", "residence"] },
+    { "x": 12, "y": 8, "width": 3, "height": 2, "gate": { "x": 13, "y": 7 }, "color": "#c08379", "stations": ["intake", "review", "residence"] }
+  ],
+  "profiles": {
+    "jarvis": { "type": "Центр управления", "role": "Координирует агентов и связь с внешним миром", "color": "#d9c58e" },
+    "atlas-platform": { "type": "Веб-платформа (Django)", "role": "Основная платформа и конструктор", "color": "#d99b71" },
+    "catalog-core": { "type": "Платформа каталога", "role": "Каталог товаров, импорт и SEO", "color": "#99c294" },
+    "storefront": { "type": "Сайт (CMS)", "role": "Публичный сайт и импорт контента", "color": "#bc9bd5" },
+    "portal-site": { "type": "Сайт (WordPress)", "role": "Портал и выгрузка статистики", "color": "#86b7d9" },
+    "insights-ext": { "type": "Расширение VS Code", "role": "Учёт сессий и токенов Copilot", "color": "#df979d" }
+  },
+  "connections": [
+    {
+      "id": "vscode", "name": "VS Code", "kind": "highway", "direction": "both",
+      "from": { "x": 0, "y": 5 }, "to": { "x": 5, "y": 5 },
+      "meaning": "Двустороннее шоссе: команды и ответы между редактором и Джарвисом."
+    },
+    {
+      "id": "github", "name": "GitHub API", "kind": "road", "direction": "both",
+      "from": { "x": 7, "y": 10 }, "to": { "x": 7, "y": 7 },
+      "meaning": "Двусторонняя дорога: запросы к API и ответы."
+    },
+    {
+      "id": "web", "name": "Интернет", "kind": "oneway", "direction": "in",
+      "from": { "x": 15, "y": 5 }, "to": { "x": 10, "y": 5 },
+      "meaning": "Односторонняя дорога: загрузка страниц и документации внутрь."
+    }
+  ],
+  "objects": [
+    { "id": "grove", "kind": "grove", "name": "Роща", "x": 5, "y": 9 },
+    { "id": "well", "kind": "well", "name": "Колодец", "x": 10, "y": 9 }
+  ],
+  "names": ["Ада", "Матвей", "Инга", "Лев", "Вера", "Тимур", "Ника", "Глеб", "Мира", "Савва", "Юна", "Олег"]
+}
